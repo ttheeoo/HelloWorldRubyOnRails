@@ -3,7 +3,8 @@ Ruby on Rails 'Hello World' web application challenge. The projects contains an 
 
 ## What I built
 - Root page with the message: 'This is my first Ruby on Rails app and I would like to show it to you!'
-- Button linking to /hello showing the message
+- Button 'Show Me' linking to /hello showing the message
+- Hello page that shows the message in the middle of the page
 - Basic inline CSS for layout and styling
 
 ## How to run locally (Windows instructions)
@@ -15,5 +16,10 @@ Ruby on Rails 'Hello World' web application challenge. The projects contains an 
 5. Open http://localhost:3000 in your browser
 
 ## Challenges / Notes
-- Used `ruby bin\rails` commands due to Windows
+- Used `ruby bin\rails` commands due to Windows not accepting bin/rails as a interanl or external command
 - Fixed a syntax error in welcome_controller.rb (missed adding another `end` which gave a syntax error). Checked error and logs and discovered the missing 'end'
+
+## Technologies 
+- Ruby 4.0.1
+- Rails 8.1.2
+- Basic inline CSS
